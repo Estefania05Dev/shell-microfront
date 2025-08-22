@@ -1,0 +1,29 @@
+<div class="home-container" style="
+    height: 564px;
+">
+  <header class="hero-section" style="
+      padding-bottom: 60px;
+      padding-top: 60px;
+  ">
+    <div class="hero-content">
+      <h1>Bienvenido al Sistema Bancario</h1>
+      <p class="lead">Una plataforma moderna para la gestión de clientes y emisión de tarjetas</p>
+    </div>
+  </header>
+
+  <section class="features-section">
+    <h2 class="section-title">Nuestras Funcionalidades</h2>
+
+    <div class="features-grid">
+      <div class="feature-card" *ngFor="let feature of features" [routerLink]="feature.route">
+        <div class="feature-icon" [style.backgroundColor]="feature.color">
+          <i class="bi" [ngClass]="feature.icon"></i>
+        </div>
+
+        <h3 class="feature-title">{{feature.title}}</h3>
+        <p class="feature-description">{{feature.description}}</p>
+        <button class="feature-button" [routerLink]="feature.route">Explorar</button>
+      </div>
+    </div>
+  </section>
+</div>
